@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+
+port_scanner/reports/*
+!port_scanner/reports/.gitkeep
